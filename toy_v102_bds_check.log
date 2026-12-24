@@ -1,0 +1,36 @@
+NO LOG FILE! - Failed to up file descriptor limit Operation not permitted
+NO LOG FILE! - setting up server logging...
+[2026-12-24 16:32:02:934 INFO] Starting Server
+[2026-12-24 16:32:02:934 INFO] Version: 1.26.71.1
+[2026-12-24 16:32:02:934 INFO] Session ID: d024e003-1b1a-425e-b7db-c63cf79129eb
+[2026-12-24 16:32:02:934 INFO] Build ID: 54583820
+[2026-12-24 16:32:02:934 INFO] Branch: r/26_u7
+[2026-12-24 16:32:02:934 INFO] Commit ID: 4f07d80ab7d80d640a3840c9adb577d6051df61e
+[2026-12-24 16:32:02:934 INFO] Configuration: Publish
+[2026-12-24 16:32:02:934 INFO] Contents of server.properties: {"allow-list":"false","content-log-console-output-enabled":"true","enable-lan-visibility":"false","level-name":"check","online-mode":"false","server-port":"19244","server-portv6":"19245","view-distance":"5"}
+[2026-12-24 16:32:02:934 INFO] Level Name: check
+[2026-12-24 16:32:02:934 INFO] Profiler config ('bootstrap.json') load result: success=1, errorMessage=(null)
+[2026-12-24 16:32:02:936 INFO] Game mode: 0 Survival
+[2026-12-24 16:32:02:936 INFO] Difficulty: 1 EASY
+[2026-12-24 16:32:02:942 INFO] Content logging to console is enabled.
+[2026-12-24 16:32:02:950 INFO] 
+
+#####################################################
+#                                                   #
+#               LOADING VANILLA WORLD               #
+#                                                   #
+#####################################################
+[2026-12-24 16:32:04:409 INFO] Opening level 'worlds/check/db'
+[2026-12-24 16:32:04:650 INFO] Pack Stack - [00] Toy v102 German Cat Voice BP (id: 47a908d0-fec5-4223-b822-7cede3954cef, version: 1.0.102) @ behavior_packs/toy
+[2026-12-24 16:32:05:178 INFO] Signed in to signaling service successfully
+[2026-12-24 16:32:06:215 INFO] Server started.
+[2026-12-24 16:32:06:216 INFO] ================ TELEMETRY MESSAGE ===================
+[2026-12-24 16:32:06:216 INFO] Server Telemetry is currently not enabled. 
+[2026-12-24 16:32:06:216 INFO] Enabling this telemetry helps us improve the game.
+[2026-12-24 16:32:06:216 INFO] 
+[2026-12-24 16:32:06:216 INFO] To enable this feature, add the line 'emit-server-telemetry=true'
+[2026-12-24 16:32:06:216 INFO] to the server.properties file in the handheld/src-server directory
+[2026-12-24 16:32:06:216 INFO] ======================================================
+[2026-12-24 16:32:12:839 INFO] Server stop requested.
+[2026-12-24 16:32:12:860 INFO] Stopping server...
+Quit correctly
