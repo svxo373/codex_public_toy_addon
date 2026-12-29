@@ -1,6 +1,8 @@
 # 애드온 다운로드
 
-- [최신: 블록 메시 v15.13 모바일 이동 손잡이](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.13_mobile_move.mcaddon) · [사용법과 검증](block_mesh_v15.13_guide.md)
+- [최신: 블록 메시 v15.14 잡은 본체 중력 해제](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.14_held_gravity.mcaddon) · [사용법과 검증](block_mesh_v15.14_guide.md)
+
+- [이전: 블록 메시 v15.13 모바일 이동 손잡이](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.13_mobile_move.mcaddon) · [사용법과 검증](block_mesh_v15.13_guide.md)
 
 - [이전: 블록 메시 v15.12 관절·중력 시험판](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.12_joints.mcaddon) · [사용법과 검증 범위](block_mesh_v15.12_guide.md)
 
