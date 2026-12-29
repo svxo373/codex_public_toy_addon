@@ -1,6 +1,8 @@
 # 애드온 다운로드
 
-- [최신: 블록 메시 + 도시 + 직접 탑승 v15.10](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.10_direct_seats.mcaddon) · [사용법](block_mesh_v15.10_guide.md)
+- [최신: 블록 메시 v15.11 경량판](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.11_lightweight.mcaddon) · [변경 사항과 사용법](block_mesh_v15.11_guide.md)
+
+- [이전: 블록 메시 + 도시 + 직접 탑승 v15.10](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.10_direct_seats.mcaddon) · [사용법](block_mesh_v15.10_guide.md)
 
 - [이전: 블록 메시 + 도시 + 조건부 회전 v15.9](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.9_conditional_rotation.mcaddon) · [사용법](block_mesh_v15.9_guide.md)
 
