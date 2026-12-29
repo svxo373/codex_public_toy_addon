@@ -1,6 +1,8 @@
 # 애드온 다운로드
 
-- [현재: 블록 메시 + 도시 생성 v15.8](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.8_city.mcaddon)
+- [최신: 블록 메시 + 도시 + 조건부 회전 v15.9](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.9_conditional_rotation.mcaddon) · [사용법](block_mesh_v15.9_guide.md)
+
+- [이전: 블록 메시 + 도시 생성 v15.8](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.8_city.mcaddon)
 - [이전 제작본: Toy + 도시 생성 v15.1](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_v15.1_city_generation.mcaddon)
 - [병합 전 원본: 블록 메시 v15.7](https://github.com/svxo373/codex_public_toy_addon/raw/refs/heads/main/toy_block_mesh_v15.7.mcaddon)
 
